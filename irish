@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sláinte · Ireland · Aug 7–16, 2026</title>
+<meta name="description" content="A nine-night family trip through Ireland — Dublin, Galway, Killarney — Aug 7–16, 2026. Flights, lodging, day-by-day plans, pubs, the whiskey trail, and a full budget.">
+<meta property="og:title" content="Sláinte · Ireland · Aug 7–16, 2026">
+<meta property="og:description" content="Nine nights on the pour — a family pilgrimage through Dublin, Galway & Kerry. Full itinerary, flights, lodging, pubs & budget.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cinzel+Decorative:wght@700&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --stout:#17120C; --stout-2:#211A11; --slate:#241B12;
+    --cream:#F4E9CE; --cream-2:#EADcic; --cream-2:#EADCBA; --paper:#FFFCF2;
+    --ink:#241B11; --ink-soft:#4B3E2C; --muted:#857457;
+    --gold:#C0892E; --gold-2:#E6B655; --gold-deep:#9A6A1E;
+    --green:#1E5E3A; --green-deep:#123F28; --green-soft:#E2ECdf; --green-soft:#E4EEE3;
+    --amber:#B5701E; --amber-bg:#F7E9CE;
+    --rust:#A33A26; --rust-bg:#F6E0D6;
+    --line:#E0D2AE; --line-soft:#ECE0C4;
+    --shadow:0 1px 2px rgba(23,18,12,.06),0 10px 34px rgba(23,18,12,.09);
+    --shadow-dark:0 14px 40px rgba(0,0,0,.4);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(circle at 12% -10%, rgba(192,137,46,.10), transparent 40%),
+                     radial-gradient(circle at 90% 0%, rgba(30,94,58,.08), transparent 38%);}
+  .container{max-width:1080px;margin:0 auto;padding:0 26px;}
+  h1,h2,h3,h4{margin:0;line-height:1.12;}
+  .cinzel{font-family:Cinzel,Georgia,serif;}
+  .gold-text{background:linear-gradient(95deg,var(--gold-deep),var(--gold-2) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
+  a{color:var(--green);text-decoration:none;border-bottom:1px solid rgba(30,94,58,.3);}
+  a:hover{border-bottom-color:var(--green);}
+  .mono{font-family:"JetBrains Mono",monospace;}
+  em{font-style:italic;}
+
+  /* NAV */
+  nav.bar{position:sticky;top:0;z-index:50;background:var(--stout);border-bottom:2px solid var(--gold);}
+  nav.bar .inner{max-width:1080px;margin:0 auto;padding:9px 22px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+  nav.bar .brand{font-family:"Cinzel Decorative",serif;font-weight:700;color:var(--gold-2);letter-spacing:.04em;font-size:.95rem;margin-right:8px;}
+  nav.bar a{font-size:.78rem;letter-spacing:.03em;color:#E9DcB6;border:1px solid rgba(192,137,46,.4);border-radius:999px;padding:4px 12px;background:rgba(255,255,255,.02);}
+  nav.bar a:hover{border-color:var(--gold-2);color:#fff;background:rgba(192,137,46,.18);}
+
+  /* HERO */
+  header.hero{position:relative;background:
+      radial-gradient(120% 90% at 50% 120%, #2a2013 0%, var(--stout) 60%);
+    color:var(--cream);overflow:hidden;padding:0 0 70px;}
+  .foam{display:block;width:100%;height:64px;margin-bottom:-1px;}
+  .hero-in{max-width:1080px;margin:0 auto;padding:30px 26px 0;position:relative;text-align:center;}
+  .hero-kick{font-family:Cinzel;font-weight:600;letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;color:var(--gold-2);}
+  .hero h1{font-family:"Cinzel Decorative",Cinzel,serif;font-weight:700;font-size:clamp(3.2rem,12vw,7rem);letter-spacing:.02em;margin:14px 0 0;
+    text-shadow:0 2px 0 rgba(0,0,0,.3);}
+  .slainte{font-family:Fraunces;font-style:italic;font-size:clamp(1.6rem,5vw,2.6rem);color:var(--gold-2);margin-top:-4px;}
+  .hero-deck{font-family:Fraunces;font-style:italic;font-size:clamp(1.05rem,2.6vw,1.4rem);color:#E8DcBd;max-width:30ch;margin:14px auto 0;line-height:1.4;}
+  .pint{width:84px;height:auto;margin:22px auto 6px;display:block;filter:drop-shadow(0 8px 14px rgba(0,0,0,.45));}
+  .hero-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin-top:24px;}
+  .hero-meta span{font-size:.82rem;color:#EBDfBf;border:1px solid rgba(192,137,46,.45);border-radius:999px;padding:5px 14px;background:rgba(0,0,0,.18);}
+  .hero-meta b{color:var(--gold-2);font-weight:600;}
+
+  /* SECTIONS */
+  section{padding:58px 0 14px;}
+  section.light{background:transparent;}
+  .rule{display:flex;align-items:center;gap:16px;margin:0 0 6px;color:var(--gold);}
+  .rule::before,.rule::after{content:"";height:1px;background:linear-gradient(90deg,transparent,var(--gold) 40%,var(--gold));flex:1;opacity:.55;}
+  .rule span{font-size:1.1rem;}
+  .kick{font-family:Cinzel;font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;color:var(--gold-deep);margin-bottom:9px;}
+  h2{font-family:Cinzel,serif;font-weight:700;font-size:clamp(1.8rem,4.4vw,2.7rem);letter-spacing:.01em;color:var(--ink);}
+  .deck{font-family:Fraunces;font-style:italic;font-size:1.2rem;color:var(--ink-soft);margin:12px 0 6px;max-width:64ch;}
+  p{margin:14px 0;}
+  .small{font-size:.86rem;color:var(--muted);}
+  .verify{font-style:italic;color:var(--amber);font-size:.84em;}
+
+  /* CARDS / GRIDS */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:24px;}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px;}
+  .card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:13px;padding:22px;box-shadow:var(--shadow);}
+  .card h3{font-family:Fraunces;font-weight:600;font-size:1.3rem;}
+  .card h4{font-family:Fraunces;font-weight:600;font-size:1.08rem;}
+
+  .pick{display:inline-block;font-family:Cinzel;font-weight:600;font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;
+    color:var(--stout);background:linear-gradient(120deg,var(--gold-2),var(--gold));border-radius:999px;padding:4px 11px;vertical-align:middle;margin-left:6px;box-shadow:0 1px 3px rgba(0,0,0,.18);}
+  .tag{display:inline-block;font-size:.7rem;letter-spacing:.03em;font-weight:600;border-radius:999px;padding:3px 9px;margin:2px 3px 2px 0;}
+  .t-book{background:var(--amber-bg);color:var(--amber);}
+  .t-free{background:var(--green-soft);color:var(--green-deep);}
+  .t-alt{background:var(--line-soft);color:var(--ink-soft);}
+  .price{font-family:"JetBrains Mono",monospace;font-size:.9rem;color:var(--green-deep);font-weight:600;}
+
+  /* CALLOUTS */
+  .callout{border-radius:12px;padding:17px 19px;margin:22px 0;border-left:4px solid var(--gold);background:#FBF1D8;box-shadow:var(--shadow);}
+  .callout.flag{border-left-color:var(--rust);background:var(--rust-bg);}
+  .callout.warn{border-left-color:var(--amber);background:var(--amber-bg);}
+  .callout h4{font-family:Cinzel;font-weight:600;font-size:.95rem;margin-bottom:5px;letter-spacing:.02em;}
+  .callout p{margin:6px 0 0;font-size:.93rem;}
+
+  /* TABLES */
+  table{width:100%;border-collapse:collapse;margin:22px 0;font-size:.92rem;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line-soft);vertical-align:top;}
+  th{background:var(--stout);color:var(--gold-2);font-family:Cinzel;font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;}
+  tr:last-child td{border-bottom:none;}
+  tbody tr:nth-child(even){background:#FBF4E2;}
+  td.num{font-family:"JetBrains Mono",monospace;white-space:nowrap;}
+  .citybar{font-family:Fraunces;font-style:italic;color:var(--green-deep);font-weight:600;}
+
+  /* DAY CARDS */
+  .controls{display:flex;gap:10px;margin:24px 0 8px;}
+  .btn{font-family:Cinzel;font-size:.74rem;font-weight:600;letter-spacing:.06em;border:1px solid var(--gold);background:var(--paper);color:var(--gold-deep);border-radius:999px;padding:8px 17px;cursor:pointer;}
+  .btn:hover{background:var(--gold);color:var(--stout);}
+  details.day{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin:14px 0;box-shadow:var(--shadow);overflow:hidden;}
+  details.day[open]{border-color:var(--gold);}
+  summary.dayhead{list-style:none;cursor:pointer;padding:16px 20px;display:flex;align-items:center;gap:15px;flex-wrap:wrap;}
+  summary.dayhead::-webkit-details-marker{display:none;}
+  .coaster{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 38% 32%,var(--gold-2),var(--gold) 70%,var(--gold-deep));
+    color:var(--stout);font-family:Cinzel;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    line-height:1;box-shadow:inset 0 0 0 3px rgba(255,255,255,.25),0 2px 5px rgba(0,0,0,.22);}
+  .coaster .d{font-size:.95rem;} .coaster .m{font-size:.52rem;letter-spacing:.06em;text-transform:uppercase;margin-top:2px;}
+  .dh-txt{display:flex;flex-direction:column;gap:1px;}
+  .dh-city{font-family:Cinzel;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);font-weight:600;}
+  .dh-theme{font-family:Fraunces;font-style:italic;font-size:1.16rem;color:var(--ink);}
+  .chev{margin-left:auto;color:var(--muted);font-size:.72rem;font-family:Cinzel;letter-spacing:.1em;align-self:center;}
+  details[open] .chev{color:var(--gold-deep);}
+  details[open] .coaster{box-shadow:inset 0 0 0 3px rgba(255,255,255,.35),0 0 0 4px rgba(192,137,46,.18),0 2px 5px rgba(0,0,0,.22);}
+  .daybody{padding:6px 22px 24px;border-top:1px solid var(--line-soft);}
+  .slot{margin:18px 0 0;}
+  .slot .lab{font-family:Cinzel;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green-deep);font-weight:600;margin-bottom:5px;}
+  .slot .rec{font-weight:500;}
+  .slot .alt{color:var(--ink-soft);font-size:.93rem;margin-top:3px;}
+  .dinecol{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px;}
+  .dinecol .opt{background:#FBF4E2;border:1px solid var(--line-soft);border-radius:10px;padding:11px 13px;font-size:.9rem;}
+  .dinecol .opt b{display:block;}
+  .getrow{background:#EFEAD7;border:1px solid var(--line);border-left:3px solid var(--green);border-radius:10px;padding:12px 14px;margin-top:6px;font-size:.92rem;}
+  .notes{font-size:.88rem;color:var(--ink-soft);border-top:1px dashed var(--line);margin-top:20px;padding-top:14px;}
+  .maplink{display:inline-block;font-family:Cinzel;font-weight:600;font-size:.78rem;letter-spacing:.04em;margin-top:14px;color:var(--gold-deep);border-bottom-color:rgba(192,137,46,.4);}
+
+  /* DARK PANEL (Pints & Drams + footer) */
+  .dark{background:radial-gradient(120% 120% at 80% -10%, #2a2012, var(--stout) 55%);color:var(--cream);border-top:3px solid var(--gold);border-bottom:3px solid var(--gold);}
+  .dark .kick{color:var(--gold-2);}
+  .dark h2{color:var(--cream);}
+  .dark .deck{color:#E6DABA;}
+  .dark a{color:var(--gold-2);border-bottom-color:rgba(230,182,85,.4);}
+  .dcard{background:rgba(255,255,255,.035);border:1px solid rgba(192,137,46,.34);border-radius:13px;padding:20px 22px;box-shadow:var(--shadow-dark);}
+  .dcard h3{font-family:Fraunces;font-weight:600;font-size:1.28rem;color:var(--gold-2);}
+  .dcard h4{font-family:Cinzel;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-2);margin:14px 0 4px;}
+  .dcard p,.dcard li{color:#EADfC4;font-size:.93rem;}
+  .dcard ul{padding-left:18px;margin:8px 0;} .dcard li{margin:6px 0;}
+  .fact{font-family:Fraunces;font-style:italic;color:var(--gold-2);font-size:1rem;border-top:1px dashed rgba(192,137,46,.4);margin-top:14px;padding-top:12px;}
+
+  ol.check{counter-reset:c;list-style:none;padding:0;margin:18px 0;}
+  ol.check li{position:relative;padding:14px 14px 14px 58px;background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:10px 0;font-size:.94rem;box-shadow:var(--shadow);}
+  ol.check li::before{counter-increment:c;content:counter(c);position:absolute;left:13px;top:12px;width:30px;height:30px;border-radius:50%;
+    background:radial-gradient(circle at 38% 32%,var(--gold-2),var(--gold) 72%);color:var(--stout);font-family:Cinzel;font-weight:700;font-size:.9rem;
+    display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 2px rgba(255,255,255,.3);}
+  ul.clean{padding-left:20px;} ul.clean li{margin:8px 0;}
+  footer .container{padding-top:40px;padding-bottom:46px;}
+  footer p{color:#D8CBA8;font-size:.84rem;}
+  .sham{color:var(--gold);}
+
+  @media(max-width:720px){
+    .grid2,.grid3,.dinecol{grid-template-columns:1fr;}
+    section{padding:44px 0 10px;}
+    .daybody{padding:6px 16px 22px;}
+  }
+</style>
+<style>
+.ha-img-placeholder{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;background:#f4f4f5;border:1px dashed #d4d4d8;border-radius:8px;color:#71717a;font-size:12px;font-family:system-ui,sans-serif;min-height:80px;padding:16px;box-sizing:border-box;animation:ha-img-pulse 1.5s ease-in-out infinite}
+.ha-img-placeholder.ha-failed{animation:none;opacity:.7}
+@keyframes ha-img-pulse{0%,100%{opacity:1}50%{opacity:.5}}
+@media(prefers-color-scheme:dark){.ha-img-placeholder{background:#27272a;border-color:#3f3f46;color:#a1a1aa}}
+</style>
+</head>
+<body>
+
+<nav class="bar"><div class="inner">
+  <span class="brand">☘ Sláinte</span>
+  <a href="#overview">Overview</a>
+  <a href="#drams">Pints &amp; Drams</a>
+  <a href="#flights">Flights</a>
+  <a href="#transport">Transport</a>
+  <a href="#lodging">Lodging</a>
+  <a href="#itinerary">Day by Day</a>
+  <a href="#budget">Budget</a>
+  <a href="#checklist">Checklist</a>
+</div></nav>
+
+<header class="hero">
+  <svg class="foam" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 L1440,0 L1440,34 C1290,70 1180,30 1010,50 C840,70 720,26 560,48 C410,68 250,32 110,52 C70,58 30,52 0,48 Z" fill="#F4E9CE"/></svg>
+  <div class="hero-in">
+    <div class="hero-kick">Céad Míle Fáilte — A Hundred Thousand Welcomes</div>
+    <h1 class="gold-text">IRELAND</h1>
+    <div class="slainte">Sláinte! — nine nights on the pour</div>
+    <svg class="pint" viewBox="0 0 80 116" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2013"/><stop offset="1" stop-color="#0e0a06"/></linearGradient></defs>
+      <path d="M17 26 L63 26 L58.5 104 Q58 110 52 110 L28 110 Q22 110 21.5 104 Z" fill="url(#g)" stroke="#C0892E" stroke-width="2.4"/>
+      <path d="M17 26 Q17 13 40 13 Q63 13 63 26 Q63 33 40 33 Q17 33 17 26 Z" fill="#F4E9CE"/>
+      <ellipse cx="31" cy="20" rx="5" ry="3.4" fill="#fff" opacity=".75"/>
+      <ellipse cx="48" cy="22" rx="3.4" ry="2.4" fill="#fff" opacity=".6"/>
+      <rect x="25" y="40" width="4" height="62" rx="2" fill="#C0892E" opacity=".28"/>
+    </svg>
+    <p class="hero-deck">A family pilgrimage of stout, Irish whiskey &amp; wild Atlantic coast — Mam &amp; the three lads.</p>
+    <div class="hero-meta">
+      <span><b>Route</b> Dublin · Galway · Killarney · Dublin</span>
+      <span><b>Dates</b> Fri Aug 7 → Sun Aug 16, 2026</span>
+      <span><b>Crew</b> 4 adults · 1 from Austin, 3 from Cleveland</span>
+      <span><b>Nights</b> 9</span>
+    </div>
+  </div>
+</header>
+
+<section id="overview" class="light"><div class="container">
+  <div class="rule"><span>☘</span></div>
+  <div class="kick">The Lay of the Land</div>
+  <h2>The Shape of the Session</h2>
+  <p class="deck">Nine nights from a bleary morning landing on Aug 7 to a Sunday flight home — eased in gently for the jet lag, two driving bases out west, and a soft landing back in Dublin.</p>
+
+  <div class="callout warn">
+    <h4>Two things sorted before we poured the first pint</h4>
+    <p><b>1 · The nights didn't add up.</b> Aug 7 → Aug 16 is <b>9 nights</b>, but the original split (Dublin 2 / Galway 3 / Killarney 2 / Dublin 1) was only 8. <b>Fix:</b> the spare night is parked in Dublin at the start for jet-lag recovery → <b>Dublin 3 / Galway 3 / Killarney 2 / Dublin 1</b>. Last night stays in Dublin, as you asked.</p>
+    <p><b>2 · The weekday was off.</b> The brief said "Thu Aug 7," but in 2026 <b>Aug 7 is a Friday</b> (Aug 16 is correctly a Sunday). Dates are fixed; weekdays corrected. The trip's Sundays — when some spots keep shorter hours — are <b>Aug 9 (Dublin)</b> and <b>Aug 16 (fly home)</b>.</p>
+  </div>
+
+  <h3 class="cinzel" style="margin-top:30px;font-size:1.2rem;color:var(--gold-deep);letter-spacing:.04em;">Night-by-night base</h3>
+  <table>
+    <thead><tr><th>Date</th><th>Day</th><th>Sleep in</th><th>What the day's for</th></tr></thead>
+    <tbody>
+      <tr><td class="num">Aug 7</td><td>Fri</td><td class="citybar">Dublin</td><td>Land ~morning · jet-lag light day + a settling pint</td></tr>
+      <tr><td class="num">Aug 8</td><td>Sat</td><td class="citybar">Dublin</td><td>Book of Kells, Guinness Storehouse, the big hitters</td></tr>
+      <tr><td class="num">Aug 9</td><td>Sun</td><td class="citybar">Dublin</td><td>Kilmainham + parks (mind Sunday hours)</td></tr>
+      <tr><td class="num">Aug 10</td><td>Mon</td><td class="citybar">Galway</td><td>Train west · old town + a trad session</td></tr>
+      <tr><td class="num">Aug 11</td><td>Tue</td><td class="citybar">Galway</td><td>Cliffs of Moher + the Burren <span class="small">(car)</span></td></tr>
+      <tr><td class="num">Aug 12</td><td>Wed</td><td class="citybar">Galway</td><td>Connemara loop — Kylemore + Sky Road <span class="small">(car)</span></td></tr>
+      <tr><td class="num">Aug 13</td><td>Thu</td><td class="citybar">Killarney</td><td>Drive south · Killarney NP, Muckross, Torc</td></tr>
+      <tr><td class="num">Aug 14</td><td>Fri</td><td class="citybar">Killarney</td><td>The big scenic day — Dingle &amp; a distillery dram</td></tr>
+      <tr><td class="num">Aug 15</td><td>Sat</td><td class="citybar">Dublin</td><td>Drive back (Rock of Cashel) · last night</td></tr>
+      <tr><td class="num">Aug 16</td><td>Sun</td><td class="citybar">— fly home</td><td>Airport + US preclearance · protect the flight</td></tr>
+    </tbody>
+  </table>
+
+  <h3 class="cinzel" style="margin-top:30px;font-size:1.2rem;color:var(--gold-deep);letter-spacing:.04em;">House assumptions</h3>
+  <ul class="clean small">
+    <li><b>The crew:</b> 4 adults — a mam and her three grown sons. <b>Flights:</b> 1 from Austin (AUS), 3 from Cleveland (CLE).</li>
+    <li><b>Lodging:</b> mid-range, set up to sleep 4 in <b>separate beds</b> (Mam her own room; lads sharing) — 2-bed apartments or two hotel rooms.</li>
+    <li><b>Pace:</b> moderate — one anchor + 1–2 options per half-day, with downtime (and recovery time).</li>
+    <li><b>Wheels:</b> no car in walkable Dublin; train out to Galway; rental car picked up in Galway, dropped in Dublin.</li>
+    <li><b>Prices:</b> peak-August <b>ranges</b>, not quotes — nothing here is an invented fare. Items marked <span class="verify">verify before booking</span> need a live check.</li>
+  </ul>
+
+  <div class="callout">
+    <h4>What it'll set you back — the four of you</h4>
+    <p>Roughly <b class="mono">$8,400–$15,000</b> all-in (flights + lodging + car + activities + food &amp; drink), about <b class="mono">$2,100–$3,750 a head</b>. Full breakdown in <a href="#budget">Budget</a>. The pints and whiskey flights are, of course, a rounding error worth every cent.</p>
+  </div>
+</div></section>
+
+<section id="drams" class="dark"><div class="container">
+  <div class="rule"><span>🥃</span></div>
+  <div class="kick">The Important Section</div>
+  <h2>Pints &amp; Drams</h2>
+  <p class="deck">You said you'd be drinking a lot of Guinness and Irish whiskey. We took that as a mission brief — here's where to do it properly.</p>
+
+  <div class="grid2">
+    <div class="dcard">
+      <h3>☘ The Guinness Pilgrimage</h3>
+      <p>The mothership is the <b>Guinness Storehouse</b> (on the books for Sat Aug 8) — seven floors up to the <b>Gravity Bar</b> for a creamy pint with a 360° view over Dublin. Book the timed slot; consider the "pour your own perfect pint" add-on.</p>
+      <h4>Where the locals swear the pint is best</h4>
+      <ul>
+        <li><b>Mulligan's</b> (Poolbeg St) — temple to the perfect pour since 1782.</li>
+        <li><b>The Gravediggers</b> (John Kavanagh, by Glasnevin) — a purist's pint.</li>
+        <li><b>Kehoe's</b> &amp; <b>The Long Hall</b> — gorgeous Victorian rooms off Grafton St.</li>
+      </ul>
+      <p class="fact">The perfect pour is two parts and takes ~119.5 seconds — let it surge and settle before the top-up. Never rush the barman.</p>
+    </div>
+
+    <div class="dcard">
+      <h3>🥃 The Whiskey Trail</h3>
+      <p>Three working distilleries fall neatly along the route:</p>
+      <ul>
+        <li><b>Jameson Bow St.</b> (Dublin, Smithfield) — the slick, classic experience + tasting.</li>
+        <li><b>Teeling Distillery</b> (Dublin, the Liberties) — first new city-centre distillery in 125 years; more craft, less crowd.</li>
+        <li><b>Dingle Distillery</b> (Co. Kerry) — small-batch whiskey &amp; gin, right in Dingle town — perfectly placed for the Aug 14 Slea Head day.</li>
+      </ul>
+      <h4>How to taste like you mean it</h4>
+      <p>Ask for a <b>flight</b>: a single pot still (Ireland's signature style), a smooth blend, and something peated. A drop of water opens it up — that's not cheating, that's craft.</p>
+    </div>
+
+    <div class="dcard">
+      <h3>🎻 Best Trad Pubs by Base</h3>
+      <h4>Dublin</h4>
+      <p>The Brazen Head (oldest, 1198) · The Cobblestone (Smithfield — serious sessions) · Devitt's.</p>
+      <h4>Galway</h4>
+      <p>Tig Cóilí · Tigh Neachtain · The Crane Bar (West End — the trad temple). Nightly sessions, no cover.</p>
+      <h4>Killarney</h4>
+      <p>Courtney's Bar (cracking whiskey list + trad) · O'Connor's · The Porterhouse.</p>
+    </div>
+
+    <div class="dcard" style="border-color:rgba(163,58,38,.55);">
+      <h3 style="color:#E89B6E;">⚠ The Craic Code — read this one</h3>
+      <h4 style="color:#E89B6E;">Designated Driver Rota</h4>
+      <p>On the car days (<b>Aug 11–15</b>) Ireland's drink-drive limit is <b>very</b> low — and the Cliffs, the Burren and Slea Head are no place for a foggy head at the wheel. <b>Nominate a non-drinking driver each day</b>, or save the serious pints for evenings back at base when the car's parked.</p>
+      <h4 style="color:#E89B6E;">House manners</h4>
+      <p>Buy your round in turn ("it's your shout") · tip the trad musicians · say <em>sláinte</em> before the first sip · and respect the two-part pour. That's the whole code.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="flights" class="light"><div class="container">
+  <div class="rule"><span>✈</span></div>
+  <div class="kick">Getting There &amp; Home</div>
+  <h2>Flights — Two Origins, One Reunion</h2>
+  <p class="deck">Both parties fly an overnight redeye out of the US on Thursday Aug 6 to land in Dublin the morning of Friday Aug 7 — ideally through the same hub so you walk out of arrivals together.</p>
+
+  <div class="callout flag">
+    <h4>⚠ Sort this first — the Cleveland nonstop skips Thursdays</h4>
+    <p>Aer Lingus runs a <b>nonstop CLE→DUB (EI86, ~7h)</b>, but it does <b>not operate on Thursdays</b> — and your redeye out is Thursday Aug 6. So for an Aug 7 morning landing the Cleveland three should fly a <b>one-stop on Thu Aug 6</b> (via Newark or Chicago). The nonstop only fits if they leave <b>Wed Aug 5</b> — which adds a Dublin night on Aug 6. <b>Recommended:</b> everyone flies one-stop Thu Aug 6 through the same hub (EWR or ORD) → joint arrival ~07:00–10:00. <span class="verify">Confirm exact Aug-6 schedules when fares load (~330 days out).</span></p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Austin → Dublin <span class="small">(1 traveler)</span></h3>
+      <p class="small">No nonstop from AUS. One-stop via an East Coast / Midwest gateway, ~15–19h total.</p>
+      <table style="margin-top:10px;">
+        <thead><tr><th>Routing</th><th>Hub</th><th>RT est.</th></tr></thead>
+        <tbody>
+          <tr><td>United, AUS→<b>EWR</b>→DUB <span class="pick">Best for meetup</span></td><td>Newark</td><td class="num">$950–1,500</td></tr>
+          <tr><td>United, AUS→<b>ORD</b>→DUB</td><td>Chicago</td><td class="num">$900–1,400</td></tr>
+          <tr><td>American, AUS→<b>PHL</b>→DUB</td><td>Philadelphia</td><td class="num">$950–1,500</td></tr>
+        </tbody>
+      </table>
+      <p class="small verify">Round-trip economy, peak August — estimate, verify before booking.</p>
+      <p><a href="https://www.google.com/travel/flights?q=flights%20from%20AUS%20to%20DUB%20on%202026-08-06%20returning%202026-08-16%201%20adult" target="_blank" rel="noopener noreferrer">↗ Google Flights — AUS round trip, 1 adult</a></p>
+    </div>
+
+    <div class="card">
+      <h3>Cleveland → Dublin <span class="small">(3 travelers)</span></h3>
+      <p class="small">Nonstop exists but is Thursday-blocked (see flag). One-stop works on Aug 6.</p>
+      <table style="margin-top:10px;">
+        <thead><tr><th>Routing</th><th>Hub</th><th>RT / person</th></tr></thead>
+        <tbody>
+          <tr><td>United, CLE→<b>EWR</b>→DUB <span class="pick">Recommended</span></td><td>Newark</td><td class="num">$950–1,500</td></tr>
+          <tr><td>United, CLE→<b>ORD</b>→DUB</td><td>Chicago</td><td class="num">$900–1,450</td></tr>
+          <tr><td>Aer Lingus nonstop <span class="tag t-alt">Wed Aug 5 only · +1 night</span></td><td>—</td><td class="num">$900–1,600</td></tr>
+        </tbody>
+      </table>
+      <p class="small verify">Per person, ×3. Peak-August estimate, verify before booking.</p>
+      <p><a href="https://www.google.com/travel/flights?q=flights%20from%20CLE%20to%20DUB%20on%202026-08-06%20returning%202026-08-16%203%20adults" target="_blank" rel="noopener noreferrer">↗ Google Flights — CLE round trip, 3 adults</a></p>
+    </div>
+  </div>
+
+  <h3 class="cinzel" style="margin-top:30px;font-size:1.2rem;color:var(--gold-deep);letter-spacing:.04em;">Coming home — Sunday Aug 16</h3>
+  <div class="grid2">
+    <div class="card">
+      <h4>Dublin → Austin <span class="small">(1)</span></h4>
+      <p class="small">Aer Lingus/United via <b>EWR</b> or <b>ORD</b>, or American via <b>PHL</b>; ~14–18h. Booked as the return half of the AUS round trip above.</p>
+    </div>
+    <div class="card">
+      <h4>Dublin → Cleveland <span class="small">(3)</span> <span class="pick">Nonstop OK</span></h4>
+      <p class="small">Aug 16 is a Sunday, so the <b>Aer Lingus DUB→CLE nonstop runs</b> (~9h, midday→afternoon) — the clean option for the Cleveland three. United via EWR/ORD is the backup.</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    <h4>US Preclearance at Dublin — build in the time</h4>
+    <p>On the way home you clear <b>US immigration &amp; customs inside Dublin Airport before boarding</b>, landing stateside as a domestic flight. Great convenience, but it adds a step — <b>get to DUB ~3 hours early</b> on Aug 16. <span class="verify">Confirm exact times + preclearance timing once booked.</span></p>
+  </div>
+
+  <p class="small">Booking alternates:
+    <a href="https://www.aerlingus.com/en-us/flights-to-dublin" target="_blank" rel="noopener noreferrer">Aer Lingus</a> ·
+    <a href="https://www.united.com/en-us/flights-from-austin-to-dublin" target="_blank" rel="noopener noreferrer">United (AUS→DUB)</a> ·
+    <a href="https://www.aerlingus.com/en-ie/flights-from-dublin-to-cleveland" target="_blank" rel="noopener noreferrer">Aer Lingus (DUB↔CLE)</a>
+  </p>
+</div></section>
+
+<section id="transport" class="light"><div class="container">
+  <div class="rule"><span>🚗</span></div>
+  <div class="kick">Moving Between Bases</div>
+  <h2>Transport — Train East, Drive West</h2>
+  <p class="deck">Skip the car in walkable Dublin, take the train to Galway, then pick up a rental to unlock the west-coast day-trips and the run south to Kerry.</p>
+
+  <div class="callout">
+    <h4>The recommended spine</h4>
+    <p><b>Dublin (no car)</b> → <b>train</b> to Galway (Aug 10) → <b>pick up the rental in Galway</b> (Aug 11) for the Cliffs, Connemara and the drive to Killarney → <b>drop it in Dublin</b> (Aug 15). The Cliffs, Connemara, Ring of Kerry, Dingle and the Gap of Dunloe are slow or pricey without a car; Dublin's core is faster on foot + Luas/taxi.</p>
+  </div>
+
+  <table>
+    <thead><tr><th>Leg</th><th>Recommended</th><th>Time</th><th>Book</th></tr></thead>
+    <tbody>
+      <tr><td><b>Dublin → Galway</b><br><span class="small">Aug 10</span></td><td><b>Irish Rail</b> from Dublin Heuston (~hourly). <span class="tag t-alt">Coach alt: Citylink / GoBus ~€13–25</span></td><td class="num">~2h13–2h40</td><td><a href="https://www.irishrail.ie" target="_blank" rel="noopener noreferrer">irishrail.ie</a></td></tr>
+      <tr><td><b>Galway → Killarney</b><br><span class="small">Aug 13</span></td><td><b>Drive</b> (M18 / N21). Public transport needs 2+ changes (~4.5–5h) — not worth it.</td><td class="num">~2h25–3h00</td><td>Rental car</td></tr>
+      <tr><td><b>Killarney → Dublin</b><br><span class="small">Aug 15</span></td><td><b>Drive</b> via Cork/M8 (stop at Rock of Cashel). <span class="tag t-alt">Lower-stress alt: drop car in Killarney + train ~3h15</span></td><td class="num">~3h15–3h45</td><td><a href="https://www.irishrail.ie" target="_blank" rel="noopener noreferrer">irishrail.ie</a></td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Renting the car</h3>
+      <ul class="clean small">
+        <li><b>Reserve an AUTOMATIC early</b> — manual is the default in Ireland and automatics sell out weeks ahead.</li>
+        <li><b>Rate:</b> automatic ~<span class="price">€60–80+/day</span> in peak August; <b>Super-CDW</b> excess waiver ~€15–30/day; second-driver ~€10–15/day. <span class="verify">verify at quote</span></li>
+        <li><b>One-way drop</b> (Galway pickup → Dublin return) is feasible; fee ~<span class="price">€30–80</span>. <span class="verify">confirm fee + location</span></li>
+        <li><b>~5 rental days</b> (Aug 11–15) — you won't need it the first Galway evening.</li>
+      </ul>
+      <p class="small">Compare: <a href="https://www.discovercars.com" target="_blank" rel="noopener noreferrer">DiscoverCars</a> · <a href="https://www.enterprise.ie" target="_blank" rel="noopener noreferrer">Enterprise</a> · <a href="https://www.europcar.ie" target="_blank" rel="noopener noreferrer">Europcar</a></p>
+    </div>
+    <div class="card">
+      <h3>Driving notes</h3>
+      <ul class="clean small">
+        <li><b>Drive on the LEFT.</b> Narrow, winding roads on the Ring of Kerry / Dingle / Burren — go slow, use the pull-ins.</li>
+        <li><b>Dublin M50</b> is a barrier-free <b>eFlow</b> toll — <b>pay online by 8pm the next day</b> or face penalties. Confirm whether the rental handles tolls. <a href="https://www.eflow.ie/how-it-works" target="_blank" rel="noopener noreferrer">eflow.ie</a></li>
+        <li>Other motorways (M7/M8 to Cork, Limerick Tunnel) have <b>pay-on-the-spot</b> plazas.</li>
+        <li><b>Parking:</b> use the town car parks in Galway &amp; Killarney; confirm hotel parking.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="small"><b>If you'd rather not drive at all:</b> base in Galway &amp; Killarney, train the long legs, and take reputable guided day-tours (Cliffs+Burren, Connemara, Aran from Galway; Ring of Kerry &amp; Dingle from Killarney). Lower-stress and cheap per head, but you lose flexibility and still face the awkward Galway→Killarney transfer. For four wanting the peninsulas on their own clock — <b>and a non-driver's freedom to enjoy a pint</b> — the car wins.</p>
+</div></section>
+
+<section id="lodging" class="light"><div class="container">
+  <div class="rule"><span>🏠</span></div>
+  <div class="kick">Where to Lay Your Head</div>
+  <h2>Lodging — Four Adults, Real Beds</h2>
+  <p class="deck">Each base needs room for four in separate beds — a 2-bedroom apartment/aparthotel or two hotel rooms. Book early; August is peak and Dublin runs hot.</p>
+  <p class="small"><b>Dublin tip:</b> book the arrival block (Aug 7–9) and the single final night (Aug 15) <b>separately</b> — don't hold one place across the empty Aug 10–14 gap while you're out west.</p>
+
+  <h3 class="citybar" style="font-size:1.4rem;margin-top:26px;">Dublin · Aug 7–9 + Aug 15</h3>
+  <div class="grid3">
+    <div class="card"><h4>Staycity Aparthotels <span class="pick">Pick · Aug 7–9</span></h4><p class="small">City Quay / Mark Street, central &amp; walkable. <b>2-bed apartment sleeps 4</b> with a kitchen — ideal for jet-lagged mornings.</p><p class="price">~€220–340 / night <span class="verify">(unit, verify)</span></p></div>
+    <div class="card"><h4>The Hendrick · Smithfield</h4><p class="small">Quieter, hip Smithfield-Stoneybatter; next to Jameson + the Luas. Book two rooms. Calmer than Temple Bar at night.</p><p class="price">~€180–300 / night <span class="verify">(per room, verify)</span></p></div>
+    <div class="card"><h4>The Spencer · IFSC <span class="pick">Pick · Aug 15</span></h4><p class="small">Docklands, by the transport links for an easy Aug 16 airport run — right base for the final night.</p><p class="price">~€190–320 / night <span class="verify">(verify)</span></p></div>
+  </div>
+  <p class="small">Search live: <a href="https://www.airbnb.com/s/Dublin--Ireland/homes?checkin=2026-08-07&checkout=2026-08-10&adults=4" target="_blank" rel="noopener noreferrer">Airbnb · Aug 7–10 (4 adults)</a> · <a href="https://www.airbnb.com/s/Dublin--Ireland/homes?checkin=2026-08-15&checkout=2026-08-16&adults=4" target="_blank" rel="noopener noreferrer">Airbnb · Aug 15 night</a> · <a href="https://www.booking.com/searchresults.html?ss=Dublin&checkin=2026-08-07&checkout=2026-08-10&group_adults=4&no_rooms=2" target="_blank" rel="noopener noreferrer">Booking.com</a></p>
+
+  <h3 class="citybar" style="font-size:1.4rem;margin-top:30px;">Galway · Aug 10–13</h3>
+  <div class="grid3">
+    <div class="card"><h4>The House Hotel <span class="pick">Pick</span></h4><p class="small">Latin Quarter — walk to every pub, restaurant and trad session. Book two rooms; best base for 3 nights.</p><p class="price">~€180–320 / night <span class="verify">(per room, verify)</span></p></div>
+    <div class="card"><h4>The Hardiman</h4><p class="small">Grand railway-era landmark on Eyre Square, steps from the train — handy on arrival day.</p><p class="price">~€200–340 / night <span class="verify">(per room, verify)</span></p></div>
+    <div class="card"><h4>the g Hotel &amp; Spa</h4><p class="small">Modern design hotel with a spa, just outside the centre (short walk/taxi) — good for a downtime evening.</p><p class="price">~€190–330 / night <span class="verify">(verify)</span></p></div>
+  </div>
+  <p class="small">Search live: <a href="https://www.airbnb.com/s/Galway--Ireland/homes?checkin=2026-08-10&checkout=2026-08-13&adults=4" target="_blank" rel="noopener noreferrer">Airbnb · Aug 10–13 (4 adults)</a> · <a href="https://www.booking.com/searchresults.html?ss=Galway&checkin=2026-08-10&checkout=2026-08-13&group_adults=4&no_rooms=2" target="_blank" rel="noopener noreferrer">Booking.com</a></p>
+
+  <h3 class="citybar" style="font-size:1.4rem;margin-top:30px;">Killarney · Aug 13–15</h3>
+  <div class="grid3">
+    <div class="card"><h4>Killarney Plaza Hotel &amp; Spa <span class="pick">Pick</span></h4><p class="small">Town centre, walk to pubs &amp; dinner, with parking — best base for a tight 2-night Ring/Dingle stay.</p><p class="price">~€180–300 / night <span class="verify">(per room, verify)</span></p></div>
+    <div class="card"><h4>The Brehon</h4><p class="small">Edge of town by the National Park; home to the well-regarded <b>Danú</b> restaurant + spa.</p><p class="price">~€190–320 / night <span class="verify">(verify)</span></p></div>
+    <div class="card"><h4>Randles / Killarney Park</h4><p class="small">Randles is characterful mid-range; the Killarney Park is the luxe splurge to end strong.</p><p class="price">~€170–360 / night <span class="verify">(verify)</span></p></div>
+  </div>
+  <p class="small">Search live: <a href="https://www.airbnb.com/s/Killarney--Ireland/homes?checkin=2026-08-13&checkout=2026-08-15&adults=4" target="_blank" rel="noopener noreferrer">Airbnb · Aug 13–15 (4 adults)</a> · <a href="https://www.booking.com/searchresults.html?ss=Killarney&checkin=2026-08-13&checkout=2026-08-15&group_adults=4&no_rooms=2" target="_blank" rel="noopener noreferrer">Booking.com</a></p>
+  <p class="small verify">All nightly figures are peak-August estimates — live prices and availability must be verified at booking.</p>
+</div></section>
+
+<section id="itinerary" class="light"><div class="container">
+  <div class="rule"><span>☘</span></div>
+  <div class="kick">The Plan, Day by Day</div>
+  <h2>Ten Days, Tap to Open</h2>
+  <p class="deck">Every day has a recommended pick plus an alternate at each turn, two dining options across price points, a map for the day's stops, and the real times and season notes you'll actually need.</p>
+  <div class="controls">
+    <button class="btn" onclick="setAll(true)">Open all</button>
+    <button class="btn" onclick="setAll(false)">Close all</button>
+  </div>
+
+  <!-- DAY 1 -->
+  <details class="day" open>
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">7</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Fri · Day 1 · Dublin · Arrival</span><span class="dh-theme">Touchdown — settle in and earn that first pint.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around:</b> DUB → city by Airlink 747 / Aircoach bus (~30–45 min, <span class="price">~€7–9pp</span>) or taxi (<span class="price">~€25–40</span>). No car. Meet the Austin + Cleveland parties at DUB arrivals (~07:00–10:00). On foot + Luas/taxi in town.</div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">Land, transfer, drop bags &amp; reset. <span class="tag t-free">No bookings</span></div><div class="alt"><b>Alt:</b> rooms rarely ready before 15:00 — use luggage storage, grab a coffee, ease in. Don't lock any timed tickets today in case energy slips.</div></div>
+      <div class="slot"><div class="lab">Afternoon</div><div class="rec">Gentle outdoor reset — St Stephen's Green + Grafton Street, then a wander through the free Trinity College grounds. Daylight + a walk is the best jet-lag cure. <span class="tag t-free">Free</span></div><div class="alt"><b>Alt:</b> National Museum of Ireland – Archaeology (free; closes 17:00) — bog bodies &amp; Celtic gold, low-energy and indoors.</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Early dinner (~18:00), then a settling pint and an early night — push past ~21:00 before sleeping.</div><div class="alt"><b>Alt:</b> one quiet pint near the hotel; resist the long-daylight urge to stay out.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · Avoca Café / Grafton St deli</b>Quick, casual, central. Walk-in.</div><div class="opt"><b>€€ · The Bank on College Green</b>Gastropub in a grand old banking hall. Walk-in.</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€ · The Brazen Head <span class="pick">Pick</span></b>Ireland's oldest pub (1198): stew, boxty, atmosphere + a first proper pint. Walk-in.</div><div class="opt"><b>€€ · Featherblade</b>Relaxed steak near Dame St. Reserve if you can.</div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Grafton+Street+Dublin&destination=Temple+Bar+Dublin&waypoints=Trinity+College+Dublin%7CSt+Stephen%27s+Green+Dublin&travelmode=walking" target="_blank" rel="noopener noreferrer">↗ Map — Day 1 walking loop</a>
+      <div class="notes"><b>Notes:</b> Jet-lag day — hydrate, chase daylight, don't nap past 20:00. Daylight lasts to ~21:30 in August. Keep it light and unbooked; the serious sessions start tomorrow.</div>
+    </div>
+  </details>
+
+  <!-- DAY 2 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">8</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Sat · Day 2 · Dublin</span><span class="dh-theme">Book of Kells by day, Gravity Bar by dusk.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around:</b> On foot in the core; Luas/taxi over to the Guinness side (~15 min).</div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">Book of Kells Experience + Trinity College (timed entry, <span class="price">~€19–26</span>, opens ~09:30). <span class="tag t-book">Book ahead — sells out summer weekends</span></div><div class="alt"><b>Note:</b> the Old Library Long Room is closed for redevelopment (to ~end-2027); the manuscript shows via the new "Book of Kells Experience." <b>Alt:</b> EPIC The Irish Emigration Museum (Docklands, ~€19–21) — interactive, superb for adults.</div></div>
+      <div class="slot"><div class="lab">Afternoon</div><div class="rec">Guinness Storehouse — Dublin's busiest attraction; rooftop <b>Gravity Bar</b> pint with 360° views (<span class="price">~€22–26+</span>). <span class="tag t-book">Book online — cheaper + timed slot</span></div><div class="alt"><b>Alt:</b> Jameson Bow St. or Teeling Distillery tour (~€20–31; book ahead). See <a href="#drams">Pints &amp; Drams</a>.</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Temple Bar for the cobbled atmosphere + trad music — drink just off the square, not in the tourist-priced Temple Bar pub itself.</div><div class="alt"><b>Alt:</b> a nicer booked dinner (below) and a session at The Cobblestone.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · Leo Burdock</b>Famous chipper near Christ Church. Takeaway/casual.</div><div class="opt"><b>€€ · The Woollen Mills</b>Modern Irish on the riverfront by Ha'penny Bridge.</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€€ · The Winding Stair <span class="pick">Pick</span></b>Beloved Irish cooking over Ha'penny Bridge. <span class="tag t-book">Reserve</span></div><div class="opt"><b>€€€ · Chapter One</b>2-Michelin; closed Sun/Mon so Sat works. Books months ahead. <span class="tag t-book">Reserve early</span> · easier alt: The Pig's Ear.</div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Trinity+College+Dublin&destination=Temple+Bar+Dublin&waypoints=Guinness+Storehouse&travelmode=walking" target="_blank" rel="noopener noreferrer">↗ Map — Trinity · Guinness · Temple Bar</a>
+      <div class="notes"><b>Notes:</b> Saturday is the busiest day — pre-book Book of Kells + Guinness for morning/early-afternoon slots. August crowds everywhere.</div>
+    </div>
+  </details>
+
+  <!-- DAY 3 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">9</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Sun · Day 3 · Dublin</span><span class="dh-theme">Gaol, green &amp; a proper Sunday session.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around:</b> On foot; taxi or Luas Red Line toward Kilmainham + Phoenix Park.</div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">Kilmainham Gaol — powerful 1916 / independence history, guided tour only (<span class="price">€8</span>). <span class="tag t-book">Essential — releases 28 days ahead &amp; sells out; official site only</span></div><div class="alt"><b>Alt:</b> St Patrick's Cathedral — but Sunday access is limited around services (~09:00–10:30 &amp; 13:00–16:30).</div></div>
+      <div class="slot"><div class="lab">Afternoon</div><div class="rec">Phoenix Park — one of Europe's largest urban parks, wild fallow deer; optional Dublin Zoo. Or IMMA (free) right beside Kilmainham. <span class="tag t-free">Park free</span></div><div class="alt"><b>Alt:</b> Christ Church Cathedral + crypt (Sun 12:30–18:30) and Dublinia (Viking/medieval Dublin).</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Relaxed Sunday dinner + a session — keep it easy before the early travel start tomorrow.</div><div class="alt"><b>Alt:</b> one last city trad night at Devitt's.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · Sunday carvery pub</b>A city-centre pub roast — hearty and easy.</div><div class="opt"><b>€€ · The Woollen Mills</b>Riverside brunch/lunch; walk-in or short wait.</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€ · The Old Spot (Bath Ave) <span class="pick">Pick</span></b>Excellent gastropub Sunday roast.</div><div class="opt"><b>€€ · Pichet or Etto</b>Both open Sunday (many top tables close Sun/Mon). <span class="tag t-book">Reserve</span></div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Kilmainham+Gaol&destination=Phoenix+Park+Dublin&travelmode=walking" target="_blank" rel="noopener noreferrer">↗ Map — Kilmainham · Phoenix Park</a>
+      <div class="notes"><b>Notes:</b> Sunday hours — National Museum opens 13:00; St Patrick's restricted around services; <b>Dublin Castle is closed all of H2 2026 (EU Presidency)</b>, so it's excluded. Book Kilmainham well ahead.</div>
+    </div>
+  </details>
+
+  <!-- DAY 4 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">10</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Mon · Day 4 · Dublin → Galway</span><span class="dh-theme">Rails west to Galway's trad heart.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around / intercity:</b> Check out → Luas Red Line or taxi to <b>Dublin Heuston</b> (~15 min) → <b>train to Galway ~2h13–2h40</b> (book advance fares, <a href="https://www.irishrail.ie" target="_blank" rel="noopener noreferrer">irishrail.ie</a>). Galway station is central — walk to your hotel. <b>Pick up the rental car tomorrow morning.</b></div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">Mid-morning train so you reach Galway by lunch. <span class="tag t-book">Reserve seats</span></div><div class="alt"><b>Alt:</b> an earlier train for a fuller afternoon.</div></div>
+      <div class="slot"><div class="lab">Afternoon</div><div class="rec">Galway on foot — Latin Quarter lanes, Spanish Arch + Galway City Museum (free), Galway Cathedral. <span class="tag t-free">Mostly free</span></div><div class="alt"><b>Alt:</b> stroll the Salthill seaside promenade (short walk/bus west).</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Trad-music session — Tig Cóilí or Taaffe's Bar (daily sessions, no cover); dinner first.</div><div class="alt"><b>Alt:</b> a quiet pint at Tigh Neachtain.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · McDonagh's Seafood House</b>Iconic Quay St fish &amp; chips. Walk-in.</div><div class="opt"><b>€€ · Hooked</b>Casual seafood, chowder &amp; mussels.</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€€ · Oscars Seafood Bistro <span class="pick">Pick</span></b>Award-winning sustainable seafood, West End. <span class="tag t-book">Reserve</span></div><div class="opt"><b>€€€ · Kirwan's Lane / Martine's</b>Refined Irish-European in the Latin Quarter. <span class="tag t-book">Book</span></div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Spanish+Arch+Galway" target="_blank" rel="noopener noreferrer">↗ Map — Galway old town</a>
+      <div class="notes"><b>Notes:</b> Train ~2.5h; no car needed tonight — Galway's centre is compact and walkable (so everyone's free for a pint). Reserve dinner; August books up fast.</div>
+    </div>
+  </details>
+
+  <!-- DAY 5 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">11</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Tue · Day 5 · Galway · Cliffs &amp; Burren</span><span class="dh-theme">The Atlantic edge — and a lunar-limestone return.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around:</b> <b>Pick up the rental car this morning</b> (automatic). Drive Galway → Cliffs ~1h30 via Doolin; loop back through the Burren. <b>Driver of the day stays dry.</b></div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">Cliffs of Moher — Ireland's iconic 214m sea cliffs + O'Brien's Tower (<span class="price">~€8 online</span> incl. parking, vs €15 gate; open 08:00–21:00). <span class="tag t-book">Book a timed slot — go before 11:00 to beat coaches</span></div><div class="alt"><b>Alt:</b> a Cliffs-of-Moher boat cruise from Doolin for the sea-level view (verify operator/season).</div></div>
+      <div class="slot"><div class="lab">Afternoon</div><div class="rec">Return on the Burren coast road (N67) — Poulnabrone Dolmen, Ballyvaughan, the Corkscrew Hill viewpoint. <span class="tag t-free">Free</span></div><div class="alt"><b>Alt:</b> Aillwee Cave / Doolin Cave detour.</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Back in Galway ~17:00–18:00 — dinner + an optional second trad session at The Crane Bar.</div><div class="alt"><b>Alt:</b> rest your driving legs.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · Gus O'Connor's Pub, Doolin</b>Famous trad pub with hearty food.</div><div class="opt"><b>€€ · Ballyvaughan seafood</b>A harbour-side spot on the Burren coast (verify).</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€€ · Oscars / Kirwan's Lane</b>The Galway dinner you didn't do Monday. <span class="tag t-book">Reserve</span></div><div class="opt"><b>€ · Quay St pub</b>Casual pints + pub food + music.</div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Galway&destination=Galway&waypoints=Cliffs+of+Moher%7CDoolin%7CBallyvaughan&travelmode=driving" target="_blank" rel="noopener noreferrer">↗ Map — Cliffs &amp; Burren loop</a>
+      <div class="notes"><b>Notes:</b> ~3h+ driving total. Aim the Cliffs slot for ~09:30–10:00. Narrow Burren lanes — slow down. Drive on the left.</div>
+    </div>
+  </details>
+
+  <!-- DAY 6 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">12</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Wed · Day 6 · Galway · Connemara</span><span class="dh-theme">Connemara wild — abbey, bog &amp; coast.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around:</b> Car — a ~6–7h Connemara loop NW of Galway (with stops).</div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">Drive to Kylemore Abbey &amp; Victorian Walled Garden (~1h15–1h30; 10:00–18:00, last adm 17:00; <span class="price">~€18</span>) — lakeside castle + restored gardens. <span class="tag t-book">Book</span></div><div class="alt"><b>Alt (full-day swap):</b> Aran Islands (Inis Mór) — ~1h to Rossaveel + 40-min ferry (~€34 return); Dún Aonghasa cliff fort, bikes. An either/or with Connemara.</div></div>
+      <div class="slot"><div class="lab">Afternoon</div><div class="rec">Connemara National Park / Letterfrack — Diamond Hill lower loop (3 km, 60–90 min, moderate) → Clifden + the Sky Road scenic loop (16 km). <span class="tag t-free">Free</span></div><div class="alt"><b>Alt:</b> Diamond Hill upper loop (7 km, strenuous — optional) or the Renvyle/Tully beaches if it's fine.</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Return via Oughterard (~1h15) — last Galway dinner + trad.</div><div class="alt"><b>Alt:</b> a quiet night before the drive south.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · Kylemore café / Clifden café</b>Easy on-route lunch.</div><div class="opt"><b>€€ · Mitchell's, Clifden</b>Well-regarded Connemara seafood.</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€€ · A final Galway favorite</b>Back in the Latin Quarter.</div><div class="opt"><b>€€€ · Martine's Wine Bar</b>The Quay St room you've not tried. <span class="tag t-book">Book</span></div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Galway&destination=Galway&waypoints=Kylemore+Abbey%7CConnemara+National+Park%7CClifden&travelmode=driving" target="_blank" rel="noopener noreferrer">↗ Map — Connemara loop</a>
+      <div class="notes"><b>Notes:</b> ~6–7h loop with stops. The upper Diamond Hill climb is strenuous and fully optional; the lower loop is easy and scenic. Fuel up before the remote stretches.</div>
+    </div>
+  </details>
+
+  <!-- DAY 7 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">13</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Thu · Day 7 · Galway → Killarney</span><span class="dh-theme">South to Kerry's lakes &amp; a Victorian house.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around / intercity:</b> Check out → <b>drive Galway → Killarney ~2h25–3h00</b> (~205–210 km via M18/N21). Optional stop: Adare (thatched-cottage village) or Bunratty Castle.</div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">Drive south (~3h), with a coffee + leg-stretch in pretty Adare.</div><div class="alt"><b>Alt:</b> break at Bunratty Castle &amp; Folk Park.</div></div>
+      <div class="slot"><div class="lab">Afternoon</div><div class="rec">Arrive Killarney early afternoon → Killarney National Park near town: Muckross House &amp; Gardens (Jul–Aug 09:15–19:00; house tour <span class="price">~€9</span>; gardens free) + Torc Waterfall (5-min walk, free) + Ross Castle (~€5). <span class="tag t-free">Park free</span></div><div class="alt"><b>Alt:</b> a jaunting-car (pony-and-trap) ride from town into the park.</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Killarney town — pubs + live music; first Kerry dinner. Courtney's Bar for a whiskey nightcap.</div><div class="alt"><b>Alt:</b> rest after the drive.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · Adare en route</b>Quick lunch in the village.</div><div class="opt"><b>€€ · Adare gastropub</b>A sit-down break on the drive.</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€ · The Porterhouse Killarney <span class="pick">Pick</span></b>Family-run gastropub — Hereford beef, seafood. Walk-in for an easy first night.</div><div class="opt"><b>€€€ · Danú at The Brehon</b>Killarney's nicer room. <span class="tag t-book">Reserve</span></div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Galway&destination=Muckross+House+Killarney&waypoints=Adare&travelmode=driving" target="_blank" rel="noopener noreferrer">↗ Map — Galway · Adare · Killarney</a>
+      <div class="notes"><b>Notes:</b> ~3h drive. Muckross House last admission 17:40. Park at the hotel; the town is walkable in the evening.</div>
+    </div>
+  </details>
+
+  <!-- DAY 8 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">14</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Fri · Day 8 · Killarney · Dingle</span><span class="dh-theme">Slea Head's wild coast — and a dram at the distillery.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around:</b> Car, full day. Killarney → Dingle ~1h30 (N86), then the Slea Head loop. <b>Driver stays dry for the distillery — swap drivers or taxi within Dingle.</b></div>
+      <div class="slot"><div class="lab">All day</div><div class="rec">Dingle Peninsula / Slea Head Drive — Dingle town, then the ~40–48 km coastal loop (3–4h with stops): Dunbeg Fort, beehive huts, Dunquin Pier, Blasket views; optional Conor Pass (Ireland's highest road). <span class="tag t-free">Free</span></div><div class="alt"><b>Alt:</b> Ring of Kerry — the classic 179 km Iveragh loop (~3.5h driving + stops: Killorglin, Waterville, Sneem, Kenmare, Ladies View, Moll's Gap). Self-drive <b>clockwise</b> to stay ahead of the coaches.</div></div>
+      <div class="slot"><div class="lab">Afternoon stop</div><div class="rec">Dingle Distillery — small-batch whiskey &amp; gin, right in town. <span class="tag t-book">Book a tour/tasting</span> (a perfect mid-loop break). See <a href="#drams">Pints &amp; Drams</a>.</div><div class="alt"><b>Alt:</b> Murphy's ice cream + a stroll of Dingle's painted harbour.</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Back to Killarney; final Kerry dinner + trad.</div><div class="alt"><b>Alt:</b> a quiet last night in.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · Dingle pub / seafood bar</b>In Dingle town — one of Ireland's best food stops.</div><div class="opt"><b>€€ · Out of the Blue, Dingle</b>Daily-catch seafood (verify hours).</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€€ · Hannigan's, Killarney</b>Traditional Irish + music nights.</div><div class="opt"><b>€€€ · Danú at The Brehon <span class="pick">Pick</span></b>If you didn't go Thursday. <span class="tag t-book">Reserve</span></div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Killarney&destination=Slea+Head+Drive+Dunquin&waypoints=Dingle&travelmode=driving" target="_blank" rel="noopener noreferrer">↗ Map — Dingle &amp; Slea Head</a>
+      <div class="notes"><b>Notes:</b> A long, rewarding day. Dingle beats the Ring of Kerry for self-drivers — equal scenery, far fewer coaches on the narrow roads, better food (and whiskey) town. Take the Ring only if you want the "classic." Fuel up.</div>
+    </div>
+  </details>
+
+  <!-- DAY 9 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">15</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Sat · Day 9 · Killarney → Dublin</span><span class="dh-theme">North again — with a medieval rock on the way.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around / intercity:</b> <b>Drive Killarney → Dublin ~3h15–3h45</b> (~300 km via Cork/M8/M7). Return the car at a Dublin city depot (or DUB airport) on arrival — confirm one-way drop + fee. <b>Lower-stress alt:</b> drop the car in Killarney and take Irish Rail to Dublin Heuston (~3h15 via Mallow) — no Dublin driving.</div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">Drive north; stop at the Rock of Cashel (~2h from Killarney, just off the M8; OPW, <span class="price">~€8</span>) — a dramatic medieval hilltop. <span class="tag t-free">Worth the detour</span></div><div class="alt"><b>Alt:</b> the no-drive option — an earlier Killarney→Dublin train.</div></div>
+      <div class="slot"><div class="lab">Afternoon</div><div class="rec">Arrive Dublin; check into the final-night hotel (Docklands/IFSC for an easy airport run); drop the car.</div><div class="alt"><b>Alt:</b> last-minute shopping on Grafton St (or Kildare Village outlet, near the M7).</div></div>
+      <div class="slot"><div class="lab">Evening</div><div class="rec">Relaxed farewell dinner + last pints; pack tonight.</div><div class="alt"><b>Alt:</b> one final trad session.</div></div>
+      <div class="slot"><div class="lab">Lunch</div><div class="dinecol"><div class="opt"><b>€ · Cashel / Cahir en route</b>A stop near the Rock.</div><div class="opt"><b>€€ · Cashel café/bistro</b>A proper sit-down break.</div></div></div>
+      <div class="slot"><div class="lab">Dinner</div><div class="dinecol"><div class="opt"><b>€€ · A Dublin favorite</b>Revisit a spot you liked on Days 1–3.</div><div class="opt"><b>€€€ · Etto / The Pig's Ear</b>A booked final-night treat. <span class="tag t-book">Reserve</span></div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Killarney&destination=Dublin&waypoints=Rock+of+Cashel&travelmode=driving" target="_blank" rel="noopener noreferrer">↗ Map — Killarney · Cashel · Dublin</a>
+      <div class="notes"><b>Notes:</b> ~3.5–4h drive + stop. Pay the M50 eFlow toll online by 8pm the next day (or confirm the rental's toll handling). A city-centre car drop avoids an airport detour; the train alt removes Dublin driving entirely (and frees everyone for a farewell pint).</div>
+    </div>
+  </details>
+
+  <!-- DAY 10 -->
+  <details class="day">
+    <summary class="dayhead">
+      <span class="coaster"><span class="d">16</span><span class="m">Aug</span></span>
+      <span class="dh-txt"><span class="dh-city">Sun · Day 10 · Dublin → Home</span><span class="dh-theme">Last pour, then wheels up.</span></span>
+      <span class="chev">tap ▾</span>
+    </summary>
+    <div class="daybody">
+      <div class="getrow"><b>Getting around:</b> Hotel → DUB by taxi (<span class="price">~€25–40</span>, 20–40 min) or Airlink/Aircoach bus. Leave early.</div>
+      <div class="slot"><div class="lab">Morning</div><div class="rec">International check-in with US preclearance — <b>get to DUB ~3 hours before departure</b>; you clear US immigration in Dublin before boarding. <span class="tag t-book">Arrive early</span></div><div class="alt"><b>Alt:</b> if your flight's later, only a light breakfast + short walk near the hotel — nothing that risks the flight.</div></div>
+      <div class="slot"><div class="lab">Afternoon / Evening</div><div class="rec">Fly home — Austin one-stop; Cleveland nonstop on the Sunday service.</div><div class="alt"><b>Alt:</b> —</div></div>
+      <div class="slot"><div class="lab">Food</div><div class="dinecol"><div class="opt"><b>€ · DUB terminal</b>Eat after preclearance, US-side gates.</div><div class="opt"><b>€ · A final airport pint</b>One for the road in departures.</div></div></div>
+      <a class="maplink" href="https://www.google.com/maps/dir/?api=1&origin=Dublin+City+Centre&destination=Dublin+Airport+DUB&travelmode=driving" target="_blank" rel="noopener noreferrer">↗ Map — city to DUB</a>
+      <div class="notes"><b>Notes:</b> Sunday departure. Preclearance means arriving early. Reconfirm bag-drop + preclearance timing the day before, and settle the rental toll/return if not already done.</div>
+    </div>
+  </details>
+</div></section>
+
+<section id="budget" class="light"><div class="container">
+  <div class="rule"><span>€</span></div>
+  <div class="kick">What It Costs</div>
+  <h2>Budget — The Whole Round</h2>
+  <p class="deck">Peak-August planning ranges, not quotes. The spread mostly reflects how nice you go on rooms and dinners, and where the fares land.</p>
+  <table>
+    <thead><tr><th>Category</th><th>Estimate · group of 4</th><th>What's inside</th></tr></thead>
+    <tbody>
+      <tr><td><b>Flights</b></td><td class="num">$3,600–6,300</td><td>Austin 1 × ~$900–1,500 + Cleveland 3 × ~$900–1,600, round trip</td></tr>
+      <tr><td><b>Lodging</b> (9 nights)</td><td class="num">€1,700–3,100</td><td>Dublin 4 nights (high), Galway 3, Killarney 2 — sleeping 4</td></tr>
+      <tr><td><b>Rental car</b> (~5 days)</td><td class="num">€550–1,000</td><td>Automatic + Super-CDW + one-way fee + fuel + tolls + parking</td></tr>
+      <tr><td><b>Train + transfers</b></td><td class="num">€150–300</td><td>Dublin→Galway train ×4, airport transfers</td></tr>
+      <tr><td><b>Activities</b></td><td class="num">€500–800</td><td>Book of Kells, Guinness, Kilmainham, Cliffs, Kylemore, Muckross, Cashel, distillery tours (×4)</td></tr>
+      <tr><td><b>Food &amp; drink</b></td><td class="num">€1,500–2,800</td><td>Casual meals + a nicer dinner per city; the pints, drams &amp; coffees</td></tr>
+      <tr><td><b>Ground subtotal</b></td><td class="num">€4,400–8,000</td><td>Everything except flights</td></tr>
+      <tr style="font-weight:700;background:#F1E4C2;"><td><b>All-in (group)</b></td><td class="num">≈ $8,400–15,000</td><td>≈ <b>$2,100–3,750 per person</b></td></tr>
+    </tbody>
+  </table>
+  <p class="small verify">All figures are estimates to verify before booking. A 2-Michelin dinner (Chapter One, ~€235pp) or the luxe Killarney Park would push the top end higher — treat those as splurge add-ons.</p>
+</div></section>
+
+<section id="checklist" class="light"><div class="container">
+  <div class="rule"><span>☘</span></div>
+  <div class="kick">Reserve in This Order</div>
+  <h2>Booking Checklist</h2>
+  <p class="deck">August is peak. The scarce, sell-out items are flights, an automatic rental car, lodging and a handful of timed tickets — lock those first, then the dinners.</p>
+  <ol class="check">
+    <li><b>Now — Flights.</b> Settle the Cleveland Thursday gap (one-stop Thu Aug 6 vs nonstop Wed Aug 5), then book both parties — same connecting hub so you land together.</li>
+    <li><b>Now — Rental car.</b> Reserve an <b>automatic</b> (they sell out weeks ahead) and confirm the one-way Galway-pickup → Dublin-return fee.</li>
+    <li><b>Now — Lodging.</b> Book Dublin Aug 7–9 and the Aug 15 night <b>separately</b>, plus Galway and Killarney. All four sleeping 4.</li>
+    <li><b>~3 months out — Chapter One</b> (if you want the Michelin dinner). The July–August diary opens ~3 months ahead and fills immediately.</li>
+    <li><b>~1 month out — Timed tickets.</b> Book of Kells Experience, Guinness Storehouse, Cliffs of Moher slot, Kylemore Abbey, Muckross House tour, Dingle Distillery tasting, plus a Dublin distillery tour and the Aran ferry if you're doing it.</li>
+    <li><b>Exactly 28 days out — Kilmainham Gaol.</b> Tickets release 28 days ahead at midnight Irish time on the official site and sell out — grab them the moment they drop.</li>
+    <li><b>~2–4 weeks out — Dinners + train.</b> Reserve Oscars (Galway), Danú/Brehon (Killarney) and any Dublin dinners, and buy advance Dublin→Galway rail fares (cheaper early).</li>
+    <li><b>During the trip — Tolls + preclearance.</b> Pay the M50 eFlow toll online by 8pm the next day after driving into Dublin; reconfirm Aug 16 preclearance/bag-drop timing the day before.</li>
+  </ol>
+</div></section>
+
+<section id="verify" class="light"><div class="container">
+  <div class="rule"><span>☘</span></div>
+  <div class="kick">Honest Caveats</div>
+  <h2>What I Couldn't Verify — &amp; Your Top 3</h2>
+  <p class="deck">Everything time-sensitive here is a sourced range, not a live quote. These are the open items to confirm before you spend a euro.</p>
+
+  <h3 class="cinzel" style="font-size:1.15rem;margin-top:22px;color:var(--gold-deep);letter-spacing:.04em;">Couldn't fully verify (treat as estimates)</h3>
+  <ul class="clean">
+    <li><b>Exact airfares and the Aug-6 / Aug-16 flight numbers &amp; times</b> — schedules load ~330 days out; ranges are peak-August estimates from carrier/aggregator data.</li>
+    <li><b>Rental specifics</b> — the automatic premium and one-way drop fee vary by supplier and date; pull a live quote.</li>
+    <li><b>Train and coach fares</b> — dynamic; advance fares are cheapest.</li>
+    <li><b>Chester Beatty</b> — it sits inside the Dublin Castle campus, closed H2 2026; confirm directly whether it's accessible in August. (Dublin Castle itself is confirmed closed and excluded.)</li>
+    <li><b>Some restaurant + distillery hours/menus</b>, and the Little Museum of Dublin price/hours.</li>
+    <li><b>All nightly lodging rates and live availability.</b></li>
+  </ul>
+
+  <div class="callout flag">
+    <h4>⚠ Top 3 to confirm first</h4>
+    <p><b>1 · The Cleveland Thursday flight gap.</b> Decide: everyone one-stop on Thu Aug 6 (keeps this exact 9-night plan) vs the Aer Lingus nonstop on Wed Aug 5 (adds a Dublin night Aug 6). Recommended: one-stop Thu Aug 6, same hub as Austin, for a joint morning arrival.</p>
+    <p><b>2 · The rental car.</b> Reserve an automatic now and confirm the Galway-pickup → Dublin-drop one-way fee — both bite if left late.</p>
+    <p><b>3 · The sell-out tickets.</b> Diary the must-books: Kilmainham (28-day release), Book of Kells, Guinness, Cliffs of Moher — plus Chapter One if you want the Michelin night.</p>
+  </div>
+</div></section>
+
+<!-- INSERT -->
+
+<footer class="dark"><div class="container">
+  <div class="rule"><span>☘</span></div>
+  <p>Built as a planning draft for Mam &amp; the three lads, Aug 7–16, 2026. Recommendations vetted against operator and official sources (Irish Rail, Cliffs of Moher, OPW/Heritage Ireland, Kylemore Abbey, Muckross House, Aer Lingus/United, eFlow, Guinness Storehouse, Jameson/Teeling/Dingle distilleries) in June 2026. <b>All prices, hours, schedules and availability are ranges to verify before booking</b> — nothing here is a quote. Drink well, drive sober, tip the musicians. <span class="sham">Sláinte ☘</span></p>
+</div></footer>
+
+<script>
+  function setAll(o){document.querySelectorAll('details.day').forEach(function(d){d.open=o;});}
+</script>
+<script>
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape' && window.parent !== window) {
+    window.parent.postMessage({ type: 'close-fullscreen' }, '*');
+  }
+});
+</script>
+<!-- broken-img-handler -->
+<script>
+(function(){
+  if(window.__brokenImgHandler)return;
+  window.__brokenImgHandler=true;
+  var MAX=5,DELAYS=[2000,4000,8000,16000,32000];
+  document.addEventListener('error',function(e){
+    var img=e.target;
+    if(!img||img.tagName!=='IMG')return;
+    var liveSrc=img.getAttribute('src');
+    var src=img.dataset.haOriginalSrc||liveSrc;
+    if(!src)return;
+    if(img.dataset.haOriginalSrc&&liveSrc&&liveSrc!==img.dataset.haOriginalSrc&&liveSrc.indexOf('_r=')<0){src=liveSrc;img.dataset.haOriginalSrc=src;img.dataset.haRetryCount='0'}
+    else if(!img.dataset.haOriginalSrc){img.dataset.haOriginalSrc=src}
+    var attempt=parseInt(img.dataset.haRetryCount||'0',10);
+    if(img.dataset.haPhId){var old=document.getElementById(img.dataset.haPhId);if(old)old.remove()}
+    var ph=document.createElement('div');
+    ph.className='ha-img-placeholder'+(attempt>=MAX?' ha-failed':'');
+    ph.id='ha-ph-'+Math.random().toString(36).slice(2,9);
+    var w=img.getAttribute('width');var h=img.getAttribute('height');
+    if(w)ph.style.width=w+(isNaN(Number(w))?'':'px');
+    else if(img.style.width)ph.style.width=img.style.width;
+    else if(img.width>1)ph.style.width=img.width+'px';
+    if(h)ph.style.height=h+(isNaN(Number(h))?'':'px');
+    else if(img.style.height)ph.style.height=img.style.height;
+    else if(img.height>1)ph.style.height=img.height+'px';
+    ph.textContent=attempt>=MAX?'Image unavailable':'Loading image\u2026';
+    img.dataset.haPhId=ph.id;
+    if(img.dataset.haOrigDisplay==null)img.dataset.haOrigDisplay=img.style.display||'';
+    img.style.display='none';
+    img.insertAdjacentElement('afterend',ph);
+    if(attempt<MAX){
+      img.dataset.haRetryCount=String(attempt+1);
+      setTimeout(function(){
+        if(!img.isConnected)return;
+        if(img.dataset.haOriginalSrc!==src)return;
+        if(img.complete&&img.naturalWidth>0)return;
+        var curSrc=img.getAttribute('src');
+        if(curSrc&&curSrc.indexOf(src)!==0)return;
+        var fresh=src+(src.indexOf('?')>=0?'&':'?')+'_r='+(attempt+1)+'_'+Date.now();
+        img.src=fresh;
+      },DELAYS[attempt]);
+    }
+  },true);
+  document.addEventListener('load',function(e){
+    var img=e.target;
+    if(!img||img.tagName!=='IMG')return;
+    if(img.dataset.haPhId){
+      var ph=document.getElementById(img.dataset.haPhId);
+      if(ph)ph.remove();
+      delete img.dataset.haPhId;
+      img.style.display=img.dataset.haOrigDisplay||'';
+      delete img.dataset.haOrigDisplay;
+      delete img.dataset.haOriginalSrc;
+      delete img.dataset.haRetryCount;
+    }
+  },true);
+})();
+</script>
+</body>
+</html>
